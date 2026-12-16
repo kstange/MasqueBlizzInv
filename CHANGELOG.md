@@ -1,13 +1,9 @@
-<<<<<<< HEAD
-# Version 12.1.7.0
-=======
-# Version 12.1.5.4
+# Version 12.1.7.1
 
 - Removed the Hide Slots option for the Combined Backpack on Retail because it no longer behaves differently from other bags
   - Note: Your Masque skin may provide a Backdrop you can enable if you prefer seeing slot artwork
 
-# Version 12.1.5.3
->>>>>>> 8b0e0e9 (Remove Hide Slots on Retail for Combined Backpack)
+# Version 12.1.7.0
 
 - Added compatibility with Retail 12.1.7
 - Updated TOC for Retail 12.1.7
