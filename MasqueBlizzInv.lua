@@ -173,8 +173,9 @@ end
 
 -- Update the visibility of Combined Backpack elements based on settings
 function Addon:Options_ContainerFrameCombinedBags_Update()
-	-- This only works on Retail due to frame design
-	if not Core:CheckVersion({ 110000, nil, 16001, 20000 }) then return end
+	-- This is only relevant in Forever. In 12.1.7 the combined backpack behavior
+	-- was finally changed to work the same way as regular bags.
+	if not Core:CheckVersion({ 110000, 120107, 16001, 20000 }) then return end
 
 	local show = not Core:GetOption('ContainerFrameCombinedBagsHideSlots')
 
@@ -412,7 +413,7 @@ function Addon:Init()
 		Callbacks.MailFrameHideSendSlots = Addon.Options_MailFrame_Update
 		Callbacks.EquipmentFlyoutFrameHideSlots = Addon.Options_EquipmentFlyout_Show
 	end
-	if Core:CheckVersion({ 110000, nil, 16001, 20000 }) then
+	if Core:CheckVersion({ 110000, 120107, 16001, 20000 }) then
 		Callbacks.ContainerFrameCombinedBagsHideSlots = Addon.Options_ContainerFrameCombinedBags_Update
 	else
 		Metadata.Options.args.ContainerFrameCombinedBags = nil
